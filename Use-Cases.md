@@ -18,8 +18,8 @@ A user is authenticated, UC1
 ### Alternate scenario
 
 4.a The system could not upload the image
-    1. System presents feedback message
-    2. Step 3 in main scenario
+1. System presents feedback message
+2. Step 3 in main scenario
 
 
 ## UC6 View uploaded images
